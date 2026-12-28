@@ -9,7 +9,7 @@ files that reach it through others and the tests that will run because of the
 change.
 
 ```
-$ python3 impact_map.py demo --changed app/billing/invoice.py
+$ python3 impact_map.py . --changed app/billing/invoice.py
 app.billing.invoice is imported by 4 file(s) in this project, directly or through others.
 
 Direct (2):
@@ -54,8 +54,8 @@ python3 impact_map.py . --changed app/core/money.py --depth 1
 python3 impact_map.py --selftest
 ```
 
-The `demo/` directory is a small project used by the examples and the
-self-test. Python 3 standard library only, no dependencies.
+The self-test builds its own small project in a temp directory, so it needs
+nothing beside this file. Python 3 standard library only, no dependencies.
 
 ## What it is not
 
